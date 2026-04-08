@@ -1,0 +1,14 @@
+[project]
+name = "simplechatbot"
+version = "0.1.0"
+description = "Designing a Simple Chatbot using LangChains"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "langchain>=1.2.15",
+    "langchain-community>=0.4.1",
+    "langchain-core>=1.2.27",
+    "langchain-google-genai>=4.2.1",
+    "langchain-groq>=1.1.2",
+    "streamlit",
+]
